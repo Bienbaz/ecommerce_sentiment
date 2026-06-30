@@ -1,0 +1,7 @@
+Section,Description,Max Points,Score,Notes
+Discovery,"Data loading, missing value handling, binary labeling (4-5 stars = Positive), TextVectorization",20,,
+Model Building,"Embedding + GlobalAveragePooling1D + Dense layers, compilation, 5-10 epochs training",25,,
+Evaluation & Test,"Training curves, specific test review prediction (""The product arrived broken...""), accuracy/metrics",20,,
+Action/Business Logic,"Confidence threshold recommendation (<0.2 for negative flag), auto-routing workflow",20,,
+Documentation,"Executed notebook outputs, README with DTA workflow & limitations",15,,
+Total,,100,,
